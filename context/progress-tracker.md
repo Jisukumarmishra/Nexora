@@ -64,6 +64,8 @@ Update this file whenever the current phase, active feature, or implementation s
 
 ## Session Notes
 
+- Restored the blank `generate-spec` task ID in `trigger/generate-spec.ts`, which failed the production type check and blocked the Vercel deployment. `npm run build` passes.
+
 - Consolidated dependency updates, Trigger.dev 4.9.10, and editor skills from the local fresh-main checkout. Kept Nexora’s branding, attribution, and typed Liveblocks canvas configuration. Local credentials and generated Trigger.dev files remain excluded.
 
 - Rebranded the application as Nexora across page metadata, authentication, example projects, AI chat, presence, and both generation tasks. The canvas uses one shared shape drag type. Layout, styles, saved project data, and task IDs are unchanged.
