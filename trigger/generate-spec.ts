@@ -94,7 +94,7 @@ Structure the spec as follows:
 Write in clear, professional technical language. Use Markdown headers, bullet points, and code blocks where appropriate. Be specific and actionable.`
 
 export const generateSpec = schemaTask({
-  id: "",
+  id: "generate-spec",
   schema: payloadSchema,
   retry: { maxAttempts: 2, minTimeoutInMs: 1000, maxTimeoutInMs: 10000, factor: 2 },
   run: async (payload) => {
